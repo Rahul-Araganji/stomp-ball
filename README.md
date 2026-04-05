@@ -84,7 +84,7 @@ pip install pygame numpy
 python game.py
 ```
 
-> Tip: Play at least 50-100 rounds to start seeing the agent adapt. The more you play, the more it learns your patterns.
+> Tip: Play at least 150-200 rounds to start seeing the agent adapt. The more you play, the more it learns your patterns.
 
 ---
 
